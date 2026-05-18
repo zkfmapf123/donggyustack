@@ -31,7 +31,7 @@ for p in "${GSTACK_PATHS[@]}"; do [ -f "$p" ] && GSTACK_SKILL="$p" && break; don
 [ -n "$GSTACK_SKILL" ] && echo "✓ $SKILL_NAME 로드: $GSTACK_SKILL" || echo "⚠️ gstack 원본 스킬 없음"
 
 # 디자인 시스템 확인
-if [ -f "docs/design-system/README.md" ]; then
+if [ -f ".claude/rules/design-system/design-system.md" ]; then
   echo "✓ 디자인 시스템 발견 — 구현 시 적용합니다"
 fi
 ```
@@ -40,4 +40,4 @@ fi
 
 **적용 규칙:**
 1. 구현 과정 설명, 결정 사항은 **한국어**로 작성
-2. `./docs/design-system/`의 색상/폰트/스페이싱 기준을 HTML에 반영
+2. `.claude/rules/design-system/design-system.md`의 색상/폰트/스페이싱 기준을 HTML에 반영

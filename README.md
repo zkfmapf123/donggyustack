@@ -123,26 +123,28 @@ PM이 요청을 분석하고 어떤 agent를 어떤 순서로 쓸지 계획을 �
 
 ## 디자인 시스템
 
-### 파일 위치
+### 파일 위치 (Single Source of Truth)
 
 ```
 .claude/rules/design-system/design-system.md
 ```
 
-현재 적용 중인 디자인 시스템: **Glow UI** (Spotify 다크 테마 기반)
+이 파일이 프로젝트의 모든 UI 결정 기준입니다.
+빈 템플릿 상태로 제공되며, 프로젝트에 맞게 채우면 모든 디자인 스킬이 자동으로 따릅니다.
 
-| 항목 | 값 |
-|------|-----|
-| 배경 | `#121212` |
-| 카드 배경 | `#181818` |
-| 액센트 | `#1DB954` (그린) |
-| 주 텍스트 | `#FFFFFF` |
-| 보조 텍스트 | `#B3B3B3` |
-| 폰트 | Inter |
+### 디자인 시스템 정의하기
+
+```
+# 대화형으로 디자인 시스템을 정의
+/design-consultation
+
+# 또는 직접 편집
+open .claude/rules/design-system/design-system.md
+```
 
 ### 자동 참조되는 스킬
 
-UI 관련 작업 시 아래 스킬들이 **자동으로** `.claude/rules/design-system/design-system.md`를 읽고 기준으로 적용합니다:
+UI 관련 작업 시 아래 스킬들이 **자동으로** 이 파일을 읽고 기준으로 적용합니다:
 
 | 스킬 | 적용 방식 |
 |------|-----------|
@@ -151,23 +153,7 @@ UI 관련 작업 시 아래 스킬들이 **자동으로** `.claude/rules/design-
 | `/design-shotgun` | 변형 생성 시 색상/폰트 기준 준수 |
 | `/design-system` | 직접 조회·수정 |
 | `/plan-design-review` | 플랜 평가 기준으로 사용 |
-
-### 디자인 시스템 수정하기
-
-```
-/design-system
-```
-
-파일을 직접 수정할 수도 있습니다:
-
-```bash
-# 직접 편집
-open .claude/rules/design-system/design-system.md
-```
-
-### 새 프로젝트에서 디자인 시스템 교체하기
-
-`.claude/rules/design-system/design-system.md` 파일 내용을 새 프로젝트의 디자인 시스템으로 교체하면 모든 스킬이 자동으로 새 시스템을 따릅니다.
+| `/design-consultation` | 새 디자인 시스템 생성 시 이 파일에 출력 |
 
 ---
 

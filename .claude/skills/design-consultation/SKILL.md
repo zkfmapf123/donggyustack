@@ -14,7 +14,7 @@ allowed-tools:
 ---
 
 > **언어 설정:** 이 스킬의 모든 응답, 디자인 제안, 문서는 **한국어**로 작성합니다.
-> 디자인 문서는 `./docs/design-system/`에 저장합니다 (`~/.gstack` 사용 금지).
+> 디자인 시스템 출력: **`.claude/rules/design-system/design-system.md`** 에 저장합니다 (`~/.gstack` 사용 금지).
 
 ```bash
 SKILL_NAME="design-consultation"
@@ -31,5 +31,5 @@ for p in "${GSTACK_PATHS[@]}"; do [ -f "$p" ] && GSTACK_SKILL="$p" && break; don
 
 **적용 규칙:**
 1. 디자인 시스템 제안, 색상/폰트 설명, 권고사항은 **한국어**로 작성
-2. DESIGN.md 대신 `./docs/design-system/README.md`에 저장
+2. DESIGN.md 대신 `.claude/rules/design-system/design-system.md`에 저장
 3. `~/.gstack/` 경로 사용 금지

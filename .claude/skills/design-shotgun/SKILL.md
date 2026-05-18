@@ -34,4 +34,4 @@ for p in "${GSTACK_PATHS[@]}"; do [ -f "$p" ] && GSTACK_SKILL="$p" && break; don
 
 **적용 규칙:**
 1. 디자인 변형 설명, 비교 분석, 선택 질문은 **한국어**로 작성
-2. 디자인 시스템(`./docs/design-system/`)이 있으면 그 기준으로 변형 생성
+2. `.claude/rules/design-system/design-system.md`가 있으면 그 기준으로 변형 생성

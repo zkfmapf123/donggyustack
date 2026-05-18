@@ -15,7 +15,7 @@ allowed-tools:
 ---
 
 > **언어 설정:** 이 스킬의 모든 응답, 질문, 출력 문서는 **한국어**로 작성합니다.
-> 디자인 리뷰 문서는 `./docs/design-system/`에 저장합니다 (`~/.gstack` 사용 금지).
+> 디자인 평가 기준: **`.claude/rules/design-system/design-system.md`** 를 먼저 읽고 그 규칙과 대조합니다.
 
 ```bash
 SKILL_NAME="plan-design-review"
@@ -36,5 +36,5 @@ done
 
 **적용 규칙:**
 1. 디자인 평가, 점수 설명, 개선 방향은 **한국어**로 작성
-2. 현재 디자인 시스템(`./docs/design-system/`)을 기준으로 평가
+2. `.claude/rules/design-system/design-system.md`를 기준으로 평가
 3. `~/.gstack/` 경로 사용 금지

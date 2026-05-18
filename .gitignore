@@ -1,1 +1,37 @@
+# PM 상태 (세션별 데이터)
 .pm
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+__pycache__/
+target/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,7 +1,18 @@
-# Glow UI Design System
+# Design System
 
-Spotify 디자인 시스템 기반의 다크 테마 UI 시스템.
-어두운 배경 + 그린 액센트 + 세련된 타이포그래피가 핵심.
+> 이 파일은 프로젝트의 **모든 UI 결정의 단일 기준(Single Source of Truth)**입니다.
+> 모든 디자인 관련 스킬(`/design-html`, `/design-review`, `/design-shotgun`, `/plan-design-review`, `/design-consultation`)이 이 파일을 자동으로 읽고 따릅니다.
+>
+> **사용법:** 아래 각 섹션을 프로젝트에 맞게 채우세요. 비어있는 섹션이 있으면 구현 시 사용자에게 확인합니다.
+
+---
+
+## 브랜드 개요
+
+- **프로젝트명:**
+- **디자인 컨셉:** <!-- 예: "미니멀 다크", "친근한 라이트", "프리미엄 글래스모피즘" -->
+- **레퍼런스:** <!-- 예: "Spotify", "Linear", "Notion", "Apple" -->
+- **테마:** <!-- light | dark | both -->
 
 ---
 
@@ -10,68 +21,69 @@ Spotify 디자인 시스템 기반의 다크 테마 UI 시스템.
 ### Primary
 | 이름 | Hex | 용도 |
 |------|-----|------|
-| Green | `#1DB954` | CTA, 액센트, 활성 상태, 아이콘 강조 |
-| White | `#FFFFFF` | 주 텍스트, 헤딩 |
-| Black | `#121212` | 앱 배경 |
+| Background | | 앱 배경 |
+| Surface | | 카드, 패널 배경 |
+| Primary | | CTA, 액센트, 활성 상태 |
+| On Primary | | Primary 위의 텍스트/아이콘 |
 
-### Decorative (선택적 강조)
+### Text
 | 이름 | Hex | 용도 |
 |------|-----|------|
-| Blue Moon | `#4C5CDB` | 정보, 링크 강조 |
-| Red Red Wine | `#C0392B` | 경고, 삭제 |
-| Mellow Yellow | `#F5C518` | 알림, 배지 |
-| Evergreen | `#27AE60` | 성공, 완료 상태 |
-| Pretty in Pink | `#FF6B9D` | 여성 타겟 강조 |
-| Pink Moon | `#C278E7` | 프리미엄, 특별 |
-| Yellow Submarine | `#F9CA24` | 하이라이트 |
+| Text Primary | | 주 텍스트, 헤딩 |
+| Text Secondary | | 보조 텍스트, 플레이스홀더 |
+| Text Disabled | | 비활성 텍스트 |
 
-### UI / Greys
+### Semantic
 | 이름 | Hex | 용도 |
 |------|-----|------|
-| Grey 0 | `#FFFFFF` | 가장 밝은 텍스트 |
-| Grey 1 | `#B3B3B3` | 보조 텍스트, 플레이스홀더 |
-| Grey 2 | `#535353` | 비활성 요소 |
-| Grey 3 | `#404040` | 구분선, 테두리 |
-| Grey 4 | `#282828` | 카드 배경 |
-| Grey 5 | `#212121` | 사이드바, 섹션 배경 |
-| Grey 6 | `#121212` | 앱 배경 (=Black) |
+| Success | | 성공, 완료 |
+| Warning | | 경고, 주의 |
+| Error | | 에러, 삭제 |
+| Info | | 정보, 링크 |
+
+### Extended (선택)
+<!-- 프로젝트에 필요한 추가 색상이 있으면 여기에 정의 -->
 
 ---
 
 ## 타이포그래피
 
-폰트: **Inter** (Google Fonts) — Circular 대체재
-
+- **폰트:** <!-- 예: Inter, Pretendard, Noto Sans KR -->
+- **폰트 로드:**
 ```css
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
-
-body { font-family: 'Inter', sans-serif; }
+/* 예시 */
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap'); */
 ```
 
 ### 스케일
 | 레벨 | 크기 | 굵기 | 용도 |
 |------|------|------|------|
-| Display | 96px / 6rem | 900 | 히어로 섹션 |
-| Heading 1 | 48px / 3rem | 800 | 페이지 타이틀 |
-| Heading 2 | 32px / 2rem | 700 | 섹션 제목 |
-| Heading 3 | 24px / 1.5rem | 700 | 카드 제목 |
-| Heading 4 | 20px / 1.25rem | 600 | 소제목 |
-| Heading 5 | 16px / 1rem | 600 | 레이블 |
-| Heading 6 | 14px / 0.875rem | 600 | 소레이블 |
-| Body 1 | 16px / 1rem | 400 | 본문 주 텍스트 |
-| Body 2 | 14px / 0.875rem | 400 | 본문 보조 텍스트 |
-| Caption | 12px / 0.75rem | 400 | 캡션, 메타 정보 |
+| Display | | | 히어로 섹션 |
+| H1 | | | 페이지 타이틀 |
+| H2 | | | 섹션 제목 |
+| H3 | | | 카드 제목 |
+| H4 | | | 소제목 |
+| Body 1 | | | 본문 주 텍스트 |
+| Body 2 | | | 본문 보조 텍스트 |
+| Caption | | | 캡션, 메타 정보 |
 
 ---
 
 ## 스페이싱
 
-4px 기반 그리드:
-```
-4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96
-```
+- **기본 단위:** <!-- 예: 4px -->
+- **스케일:** <!-- 예: 4, 8, 12, 16, 24, 32, 48, 64 -->
 
-Tailwind 기준: `p-1(4px)` / `p-2(8px)` / `p-4(16px)` / `p-6(24px)` / `p-8(32px)` / `p-12(48px)` / `p-16(64px)`
+---
+
+## 모서리 (Border Radius)
+
+| 용도 | 값 |
+|------|-----|
+| 버튼 | <!-- 예: 9999px (pill), 8px, 4px --> |
+| 카드 | |
+| 입력 필드 | |
+| 모달/다이얼로그 | |
 
 ---
 
@@ -79,13 +91,13 @@ Tailwind 기준: `p-1(4px)` / `p-2(8px)` / `p-4(16px)` / `p-6(24px)` / `p-8(32px
 
 ```css
 /* 카드 기본 */
-box-shadow: 0 4px 60px rgba(0,0,0,0.5);
+/* box-shadow: ; */
 
 /* 호버 */
-box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+/* box-shadow: ; */
 
 /* 팝업/드롭다운 */
-box-shadow: 0 16px 24px rgba(0,0,0,0.3), 0 6px 8px rgba(0,0,0,0.2);
+/* box-shadow: ; */
 ```
 
 ---
@@ -93,18 +105,24 @@ box-shadow: 0 16px 24px rgba(0,0,0,0.3), 0 6px 8px rgba(0,0,0,0.2);
 ## 레이아웃
 
 ```
+<!-- 앱 레이아웃 구조를 ASCII로 정의 -->
+<!-- 예:
 app-layout:
   ┌─────────────────────────────┐
   │ Header (64px)               │
   ├──────────┬──────────────────┤
-  │LeftMenu  │  Main Content    │
+  │ Sidebar  │  Main Content    │
   │ (240px)  │  (flex-1)        │
   └──────────┴──────────────────┘
-
-반응형:
-  - desktop: sidebar + main
-  - mobile: sidebar 숨김, bottom nav 또는 hamburger
+-->
 ```
+
+### 반응형 브레이크포인트
+| 이름 | 너비 | 변경 사항 |
+|------|------|-----------|
+| Mobile | | |
+| Tablet | | |
+| Desktop | | |
 
 ---
 
@@ -112,220 +130,46 @@ app-layout:
 
 ### Button
 
-**PrimaryButton** — 녹색 배경, 흰 텍스트, pill 형태
+**PrimaryButton**
 ```css
-background: #1DB954;
-color: #000;
-border-radius: 9999px; /* pill */
-padding: 12px 32px;
-font-weight: 700;
-font-size: 14px;
-letter-spacing: 0.1em;
-text-transform: uppercase;
-
-hover: { background: #1ed760; transform: scale(1.04); }
-active: { transform: scale(0.98); }
+/* 주요 CTA 버튼 스타일 */
 ```
 
-**SecondaryButton** — 투명 배경, 흰 테두리
+**SecondaryButton**
 ```css
-background: transparent;
-color: #FFFFFF;
-border: 1px solid #FFFFFF;
-border-radius: 9999px;
-padding: 11px 32px;
-
-hover: { border-color: #1DB954; color: #1DB954; }
+/* 보조 버튼 스타일 */
 ```
 
-**TextButton** — 테두리 없음, 텍스트만
+**TextButton**
 ```css
-background: transparent;
-color: #B3B3B3;
-padding: 8px 0;
-
-hover: { color: #FFFFFF; }
+/* 텍스트 전용 버튼 */
 ```
-
-**ActionButton** — 아이콘 전용 원형 버튼
-```css
-background: transparent;
-color: #B3B3B3;
-width: 32px; height: 32px;
-border-radius: 50%;
-
-hover: { color: #FFFFFF; }
-active: { color: #1DB954; }
-```
-
-**Pills (필터 탭)**
-```css
-/* 선택됨 */
-background: #FFFFFF; color: #000;
-border-radius: 9999px; padding: 6px 16px;
-
-/* 미선택 */
-background: #282828; color: #FFFFFF;
-```
-
----
 
 ### Input
-
-**Search / Primary** — 밝은 배경, 검색 아이콘
 ```css
-background: #FFFFFF;
-color: #121212;
-border-radius: 9999px;
-padding: 12px 48px;
-font-size: 14px;
-
-/* 아이콘: 좌측 검색, 우측 x(지우기) */
+/* 입력 필드 기본 스타일 */
 ```
-
-**Search / Secondary** — 어두운 배경 (인라인 검색)
-```css
-background: #3E3E3E;
-color: #FFFFFF;
-border-radius: 4px;
-padding: 10px 40px;
-```
-
----
-
-### Navigation
-
-**LeftMenu**
-```css
-background: #000000;
-width: 240px;
-padding: 24px 8px;
-
-/* MenuItem */
-color: #B3B3B3;
-padding: 8px 16px;
-border-radius: 4px;
-font-weight: 600;
-font-size: 14px;
-
-/* MenuItem 활성 */
-color: #FFFFFF;
-background: transparent;
-/* 좌측 녹색 아이콘으로 구분 */
-```
-
-**Header**
-```css
-background: rgba(18,18,18,0.8);
-backdrop-filter: blur(12px);
-height: 64px;
-padding: 0 32px;
-
-/* 좌측: 뒤로/앞으로 버튼 */
-/* 우측: 유저 아바타 + 이름 드롭다운 */
-```
-
----
 
 ### Card
-
-**일반 카드 (PlaylistCard / AlbumCard)**
 ```css
-background: #181818;
-border-radius: 6px;
-padding: 16px;
-
-hover: {
-  background: #282828;
-  /* play 버튼 floating 표시 */
-}
-
-/* play 버튼 (hover 시) */
-position: absolute; right: 8px; bottom: 8px;
-background: #1DB954;
-border-radius: 50%; width: 48px; height: 48px;
-box-shadow: 0 8px 8px rgba(0,0,0,0.3);
+/* 카드 컴포넌트 기본 스타일 */
 ```
 
-**ArtistCard** — 원형 썸네일
+### Navigation
 ```css
-/* 썸네일 */
-border-radius: 50%;
-aspect-ratio: 1;
-
-/* 텍스트 */
-font-weight: 700;
-color: #FFFFFF;
+/* 네비게이션 스타일 */
 ```
-
----
-
-### Hero Banner
-
-```css
-/* 아티스트/앨범 히어로 */
-background: linear-gradient(transparent 0, rgba(0,0,0,.5) 100%),
-            url([이미지]) center/cover;
-min-height: 340px;
-padding: 0 32px 24px;
-display: flex; align-items: flex-end;
-
-/* 타이틀 */
-font-size: 96px; font-weight: 900; color: #FFFFFF;
-
-/* 서브타이틀 */
-font-size: 14px; color: #FFFFFF; font-weight: 400;
-```
-
----
-
-### List / Table
-
-```css
-/* 헤더 */
-color: #B3B3B3; font-size: 12px;
-letter-spacing: 0.1em; text-transform: uppercase;
-border-bottom: 1px solid #282828;
-padding: 0 16px 8px;
-
-/* 행 */
-padding: 8px 16px;
-border-radius: 4px;
-color: #B3B3B3;
-
-/* 행 호버 */
-background: #282828; color: #FFFFFF;
-
-/* 행 선택 (active) */
-background: #333333; color: #FFFFFF;
-```
-
----
 
 ### Dropdown
-
 ```css
-background: #282828;
-border-radius: 4px;
-padding: 4px;
-box-shadow: 0 16px 24px rgba(0,0,0,0.3), 0 6px 8px rgba(0,0,0,0.2);
-
-/* 항목 */
-padding: 11px 16px;
-font-size: 14px; color: #FFFFFF;
-border-radius: 2px;
-
-/* 항목 호버 */
-background: #3E3E3E;
-
-/* 구분선 */
-border-top: 1px solid #535353;
-margin: 4px 0;
+/* 드롭다운/셀렉트 스타일 */
 ```
+
+<!-- 필요한 컴포넌트를 추가로 정의하세요 -->
 
 ---
 
-## Tailwind 커스텀 설정 (tailwind.config.js)
+## Tailwind 커스텀 설정 (선택)
 
 ```js
 /** @type {import('tailwindcss').Config} */
@@ -334,26 +178,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        green: {
-          DEFAULT: '#1DB954',
-          hover: '#1ed760',
-        },
-        gray: {
-          0: '#FFFFFF',
-          1: '#B3B3B3',
-          2: '#535353',
-          3: '#404040',
-          4: '#282828',
-          5: '#212121',
-          6: '#121212',
-        },
-        black: '#121212',
+        // 위 색상 팔레트에 맞게 정의
       },
       fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-      },
-      borderRadius: {
-        pill: '9999px',
+        // 위 타이포그래피에 맞게 정의
       },
     },
   },
@@ -365,10 +193,7 @@ export default {
 
 ## 적용 규칙
 
-1. **배경**: 기본 `#121212`, 카드 `#181818`, 사이드바 `#000000`
-2. **텍스트**: 주 `#FFFFFF`, 보조 `#B3B3B3`, 비활성 `#535353`
-3. **액센트**: 오직 `#1DB954` (녹색) 하나만 사용
-4. **버튼**: 주요 액션은 PrimaryButton, 보조는 SecondaryButton
-5. **호버**: 배경 밝아지거나 텍스트 흰색으로 변경
-6. **전환**: `transition-all duration-200 ease-in-out` 기본 적용
-7. **폰트 굵기**: 제목 700+, 레이블 600, 본문 400
+1. 이 파일에 정의된 색상/폰트/스페이싱만 사용
+2. 정의되지 않은 값이 필요하면 사용자에게 먼저 확인
+3. 모든 인터랙션에 `transition` 기본 적용
+4. 반응형 기준은 위 브레이크포인트를 따름

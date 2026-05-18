@@ -38,5 +38,5 @@ done
 
 **적용 규칙:**
 1. 디자인 이슈 설명, 개선 제안, 수정 내용은 **한국어**로 작성
-2. 현재 디자인 시스템(`./docs/design-system/`)을 먼저 확인하고 기준으로 적용
+2. `.claude/rules/design-system/design-system.md`를 먼저 읽고 기준으로 적용
 3. `~/.gstack/` 경로 사용 금지
